@@ -28,7 +28,8 @@
    "The Halo Effect",
    "The Pratfall Effect",
    "The Mere-Exposure Effect",
-   "The Disposition Effect"
+   "The Disposition Effect",
+   "The Affect Heuristic"
   ],
   "vocab": [
    "Equanimity",
@@ -58,7 +59,8 @@
    "Dispassionate",
    "Underscore",
    "Equivocal",
-   "Volatile"
+   "Volatile",
+   "Ebullient"
   ],
   "finance": [
    "Compound Growth",
@@ -88,7 +90,8 @@
    "Return on Invested Capital (ROIC)",
    "Operating Margin",
    "IPO Float and Lock-Up Periods",
-   "Correlation Spikes in Selloffs"
+   "Correlation Spikes in Selloffs",
+   "Multiple Expansion vs. Earnings Growth"
   ],
   "business": [
    "Value Proposition",
@@ -118,7 +121,8 @@
    "Vertical Integration",
    "Working Capital",
    "Cohort Analysis",
-   "Customer Dependence on a Single Technology Cycle"
+   "Customer Dependence on a Single Technology Cycle",
+   "Key-Person Risk"
   ],
   "mental_model": [
    "Second-Order Thinking",
@@ -148,7 +152,8 @@
    "Activation Energy",
    "Survivorship in Your Own Data (Selection Effects)",
    "Expected Value",
-   "The Map of Your Own Reactions (Emotional Pre-Commitment Check)"
+   "The Map of Your Own Reactions (Emotional Pre-Commitment Check)",
+   "The Eisenhower Matrix"
   ],
   "sales": [
    "Open-Ended Discovery Questions",
@@ -175,11 +180,12 @@
    "Qualifying a Deal (Budget, Authority, Need, Timeline)",
    "The Boomerang Question",
    "The Takeaway Close (Permission to Close the File)",
-   "The Labeled Emotion (Tactical Empathy)"
+   "The Labeled Emotion (Tactical Empathy)",
+   "Calibrated Questions"
   ]
  },
  "last_vocab": {
-  "word": "Volatile",
-  "def": "Liable to change quickly and unpredictably, especially for the worse."
+  "word": "Ebullient",
+  "def": "Full of energy, enthusiasm, and high spirits."
  }
 }
