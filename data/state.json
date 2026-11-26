@@ -29,7 +29,8 @@
    "The Pratfall Effect",
    "The Mere-Exposure Effect",
    "The Disposition Effect",
-   "The Affect Heuristic"
+   "The Affect Heuristic",
+   "Hyperbolic Discounting"
   ],
   "vocab": [
    "Equanimity",
@@ -60,7 +61,8 @@
    "Underscore",
    "Equivocal",
    "Volatile",
-   "Ebullient"
+   "Ebullient",
+   "Succinct"
   ],
   "finance": [
    "Compound Growth",
@@ -91,7 +93,8 @@
    "Operating Margin",
    "IPO Float and Lock-Up Periods",
    "Correlation Spikes in Selloffs",
-   "Multiple Expansion vs. Earnings Growth"
+   "Multiple Expansion vs. Earnings Growth",
+   "Credit Spreads and Default Swaps"
   ],
   "business": [
    "Value Proposition",
@@ -122,7 +125,8 @@
    "Working Capital",
    "Cohort Analysis",
    "Customer Dependence on a Single Technology Cycle",
-   "Key-Person Risk"
+   "Key-Person Risk",
+   "Debt vs. Equity Financing"
   ],
   "mental_model": [
    "Second-Order Thinking",
@@ -153,7 +157,8 @@
    "Survivorship in Your Own Data (Selection Effects)",
    "Expected Value",
    "The Map of Your Own Reactions (Emotional Pre-Commitment Check)",
-   "The Eisenhower Matrix"
+   "The Eisenhower Matrix",
+   "Satisficing vs. Maximizing"
   ],
   "sales": [
    "Open-Ended Discovery Questions",
@@ -181,11 +186,12 @@
    "The Boomerang Question",
    "The Takeaway Close (Permission to Close the File)",
    "The Labeled Emotion (Tactical Empathy)",
-   "Calibrated Questions"
+   "Calibrated Questions",
+   "The Upfront Contract"
   ]
  },
  "last_vocab": {
-  "word": "Ebullient",
-  "def": "Full of energy, enthusiasm, and high spirits."
+  "word": "Succinct",
+  "def": "Expressed clearly in few words, with no unnecessary detail."
  }
 }
