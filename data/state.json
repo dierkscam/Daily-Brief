@@ -30,7 +30,8 @@
    "The Mere-Exposure Effect",
    "The Disposition Effect",
    "The Affect Heuristic",
-   "Hyperbolic Discounting"
+   "Hyperbolic Discounting",
+   "The Fundamental Attribution Error"
   ],
   "vocab": [
    "Equanimity",
@@ -62,7 +63,8 @@
    "Equivocal",
    "Volatile",
    "Ebullient",
-   "Succinct"
+   "Succinct",
+   "Cursory"
   ],
   "finance": [
    "Compound Growth",
@@ -94,7 +96,8 @@
    "IPO Float and Lock-Up Periods",
    "Correlation Spikes in Selloffs",
    "Multiple Expansion vs. Earnings Growth",
-   "Credit Spreads and Default Swaps"
+   "Credit Spreads and Default Swaps",
+   "Bond Duration and Interest Rate Sensitivity"
   ],
   "business": [
    "Value Proposition",
@@ -126,7 +129,8 @@
    "Cohort Analysis",
    "Customer Dependence on a Single Technology Cycle",
    "Key-Person Risk",
-   "Debt vs. Equity Financing"
+   "Debt vs. Equity Financing",
+   "Disruptive Innovation"
   ],
   "mental_model": [
    "Second-Order Thinking",
@@ -158,7 +162,8 @@
    "Expected Value",
    "The Map of Your Own Reactions (Emotional Pre-Commitment Check)",
    "The Eisenhower Matrix",
-   "Satisficing vs. Maximizing"
+   "Satisficing vs. Maximizing",
+   "First Principles Thinking"
   ],
   "sales": [
    "Open-Ended Discovery Questions",
@@ -187,11 +192,12 @@
    "The Takeaway Close (Permission to Close the File)",
    "The Labeled Emotion (Tactical Empathy)",
    "Calibrated Questions",
-   "The Upfront Contract"
+   "The Upfront Contract",
+   "Implication Questions (SPIN Selling)"
   ]
  },
  "last_vocab": {
-  "word": "Succinct",
-  "def": "Expressed clearly in few words, with no unnecessary detail."
+  "word": "Cursory",
+  "def": "Done quickly, without close attention to detail."
  }
 }
