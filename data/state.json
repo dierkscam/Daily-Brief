@@ -31,7 +31,8 @@
    "The Disposition Effect",
    "The Affect Heuristic",
    "Hyperbolic Discounting",
-   "The Fundamental Attribution Error"
+   "The Fundamental Attribution Error",
+   "The Peak-End Rule"
   ],
   "vocab": [
    "Equanimity",
@@ -64,7 +65,8 @@
    "Volatile",
    "Ebullient",
    "Succinct",
-   "Cursory"
+   "Cursory",
+   "Pivotal"
   ],
   "finance": [
    "Compound Growth",
@@ -97,7 +99,8 @@
    "Correlation Spikes in Selloffs",
    "Multiple Expansion vs. Earnings Growth",
    "Credit Spreads and Default Swaps",
-   "Bond Duration and Interest Rate Sensitivity"
+   "Bond Duration and Interest Rate Sensitivity",
+   "Earnings Per Share (EPS) and Earnings Surprises"
   ],
   "business": [
    "Value Proposition",
@@ -130,7 +133,8 @@
    "Customer Dependence on a Single Technology Cycle",
    "Key-Person Risk",
    "Debt vs. Equity Financing",
-   "Disruptive Innovation"
+   "Disruptive Innovation",
+   "Bootstrapping vs. Outside Funding"
   ],
   "mental_model": [
    "Second-Order Thinking",
@@ -163,7 +167,8 @@
    "The Map of Your Own Reactions (Emotional Pre-Commitment Check)",
    "The Eisenhower Matrix",
    "Satisficing vs. Maximizing",
-   "First Principles Thinking"
+   "First Principles Thinking",
+   "The Two-Minute Rule"
   ],
   "sales": [
    "Open-Ended Discovery Questions",
@@ -193,11 +198,12 @@
    "The Labeled Emotion (Tactical Empathy)",
    "Calibrated Questions",
    "The Upfront Contract",
-   "Implication Questions (SPIN Selling)"
+   "Implication Questions (SPIN Selling)",
+   "The Pause-and-Ask Opener (Agenda Setting)"
   ]
  },
  "last_vocab": {
-  "word": "Cursory",
-  "def": "Done quickly, without close attention to detail."
+  "word": "Pivotal",
+  "def": "Of crucial importance because other things depend on it; a turning point."
  }
 }
