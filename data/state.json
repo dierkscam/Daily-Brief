@@ -32,7 +32,8 @@
    "The Affect Heuristic",
    "Hyperbolic Discounting",
    "The Fundamental Attribution Error",
-   "The Peak-End Rule"
+   "The Peak-End Rule",
+   "Self-Serving Bias"
   ],
   "vocab": [
    "Equanimity",
@@ -66,7 +67,8 @@
    "Ebullient",
    "Succinct",
    "Cursory",
-   "Pivotal"
+   "Pivotal",
+   "Contingent"
   ],
   "finance": [
    "Compound Growth",
@@ -100,7 +102,8 @@
    "Multiple Expansion vs. Earnings Growth",
    "Credit Spreads and Default Swaps",
    "Bond Duration and Interest Rate Sensitivity",
-   "Earnings Per Share (EPS) and Earnings Surprises"
+   "Earnings Per Share (EPS) and Earnings Surprises",
+   "Cyclical Industries and Upcycles"
   ],
   "business": [
    "Value Proposition",
@@ -134,7 +137,8 @@
    "Key-Person Risk",
    "Debt vs. Equity Financing",
    "Disruptive Innovation",
-   "Bootstrapping vs. Outside Funding"
+   "Bootstrapping vs. Outside Funding",
+   "Recurring Revenue"
   ],
   "mental_model": [
    "Second-Order Thinking",
@@ -168,7 +172,8 @@
    "The Eisenhower Matrix",
    "Satisficing vs. Maximizing",
    "First Principles Thinking",
-   "The Two-Minute Rule"
+   "The Two-Minute Rule",
+   "Via Negativa"
   ],
   "sales": [
    "Open-Ended Discovery Questions",
@@ -199,11 +204,12 @@
    "Calibrated Questions",
    "The Upfront Contract",
    "Implication Questions (SPIN Selling)",
-   "The Pause-and-Ask Opener (Agenda Setting)"
+   "The Pause-and-Ask Opener (Agenda Setting)",
+   "Handling 'I Need to Think It Over'"
   ]
  },
  "last_vocab": {
-  "word": "Pivotal",
-  "def": "Of crucial importance because other things depend on it; a turning point."
+  "word": "Contingent",
+  "def": "Dependent on something else happening or being true; possible but not certain."
  }
 }
