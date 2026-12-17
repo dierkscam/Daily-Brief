@@ -33,7 +33,8 @@
    "Hyperbolic Discounting",
    "The Fundamental Attribution Error",
    "The Peak-End Rule",
-   "Self-Serving Bias"
+   "Self-Serving Bias",
+   "The Bandwagon Effect"
   ],
   "vocab": [
    "Equanimity",
@@ -68,7 +69,8 @@
    "Succinct",
    "Cursory",
    "Pivotal",
-   "Contingent"
+   "Contingent",
+   "Heed"
   ],
   "finance": [
    "Compound Growth",
@@ -103,7 +105,8 @@
    "Credit Spreads and Default Swaps",
    "Bond Duration and Interest Rate Sensitivity",
    "Earnings Per Share (EPS) and Earnings Surprises",
-   "Cyclical Industries and Upcycles"
+   "Cyclical Industries and Upcycles",
+   "Capital Expenditures (CapEx)"
   ],
   "business": [
    "Value Proposition",
@@ -138,7 +141,8 @@
    "Debt vs. Equity Financing",
    "Disruptive Innovation",
    "Bootstrapping vs. Outside Funding",
-   "Recurring Revenue"
+   "Recurring Revenue",
+   "Marginal Cost and the Zero-Marginal-Cost Model"
   ],
   "mental_model": [
    "Second-Order Thinking",
@@ -173,7 +177,8 @@
    "Satisficing vs. Maximizing",
    "First Principles Thinking",
    "The Two-Minute Rule",
-   "Via Negativa"
+   "Via Negativa",
+   "The Ladder of Inference"
   ],
   "sales": [
    "Open-Ended Discovery Questions",
@@ -205,11 +210,12 @@
    "The Upfront Contract",
    "Implication Questions (SPIN Selling)",
    "The Pause-and-Ask Opener (Agenda Setting)",
-   "Handling 'I Need to Think It Over'"
+   "Handling 'I Need to Think It Over'",
+   "The Challenger Teach-Tailor-Take Control Approach"
   ]
  },
  "last_vocab": {
-  "word": "Contingent",
-  "def": "Dependent on something else happening or being true; possible but not certain."
+  "word": "Heed",
+  "def": "To pay careful attention to advice, a warning, or a signal."
  }
 }
