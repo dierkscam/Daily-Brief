@@ -34,7 +34,8 @@
    "The Fundamental Attribution Error",
    "The Peak-End Rule",
    "Self-Serving Bias",
-   "The Bandwagon Effect"
+   "The Bandwagon Effect",
+   "Optimism Bias"
   ],
   "vocab": [
    "Equanimity",
@@ -70,7 +71,8 @@
    "Cursory",
    "Pivotal",
    "Contingent",
-   "Heed"
+   "Heed",
+   "Ambivalent"
   ],
   "finance": [
    "Compound Growth",
@@ -106,7 +108,8 @@
    "Bond Duration and Interest Rate Sensitivity",
    "Earnings Per Share (EPS) and Earnings Surprises",
    "Cyclical Industries and Upcycles",
-   "Capital Expenditures (CapEx)"
+   "Capital Expenditures (CapEx)",
+   "Dividend Yield and Payout Ratio"
   ],
   "business": [
    "Value Proposition",
@@ -142,7 +145,8 @@
    "Disruptive Innovation",
    "Bootstrapping vs. Outside Funding",
    "Recurring Revenue",
-   "Marginal Cost and the Zero-Marginal-Cost Model"
+   "Marginal Cost and the Zero-Marginal-Cost Model",
+   "Land and Expand"
   ],
   "mental_model": [
    "Second-Order Thinking",
@@ -178,7 +182,8 @@
    "First Principles Thinking",
    "The Two-Minute Rule",
    "Via Negativa",
-   "The Ladder of Inference"
+   "The Ladder of Inference",
+   "The Law of Large Numbers"
   ],
   "sales": [
    "Open-Ended Discovery Questions",
@@ -211,11 +216,12 @@
    "Implication Questions (SPIN Selling)",
    "The Pause-and-Ask Opener (Agenda Setting)",
    "Handling 'I Need to Think It Over'",
-   "The Challenger Teach-Tailor-Take Control Approach"
+   "The Challenger Teach-Tailor-Take Control Approach",
+   "No-Oriented Questions"
   ]
  },
  "last_vocab": {
-  "word": "Heed",
-  "def": "To pay careful attention to advice, a warning, or a signal."
+  "word": "Ambivalent",
+  "def": "Having mixed or conflicting feelings about something, wanting two opposite things at once."
  }
 }
