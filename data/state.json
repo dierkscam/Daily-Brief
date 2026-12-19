@@ -35,7 +35,8 @@
    "The Peak-End Rule",
    "Self-Serving Bias",
    "The Bandwagon Effect",
-   "Optimism Bias"
+   "Optimism Bias",
+   "Mental Accounting"
   ],
   "vocab": [
    "Equanimity",
@@ -72,7 +73,8 @@
    "Pivotal",
    "Contingent",
    "Heed",
-   "Ambivalent"
+   "Ambivalent",
+   "Prescient"
   ],
   "finance": [
    "Compound Growth",
@@ -109,7 +111,8 @@
    "Earnings Per Share (EPS) and Earnings Surprises",
    "Cyclical Industries and Upcycles",
    "Capital Expenditures (CapEx)",
-   "Dividend Yield and Payout Ratio"
+   "Dividend Yield and Payout Ratio",
+   "Tax-Loss Harvesting and the Wash-Sale Rule"
   ],
   "business": [
    "Value Proposition",
@@ -146,7 +149,8 @@
    "Bootstrapping vs. Outside Funding",
    "Recurring Revenue",
    "Marginal Cost and the Zero-Marginal-Cost Model",
-   "Land and Expand"
+   "Land and Expand",
+   "Burn Rate and Runway"
   ],
   "mental_model": [
    "Second-Order Thinking",
@@ -183,7 +187,8 @@
    "The Two-Minute Rule",
    "Via Negativa",
    "The Ladder of Inference",
-   "The Law of Large Numbers"
+   "The Law of Large Numbers",
+   "The Barbell Strategy"
   ],
   "sales": [
    "Open-Ended Discovery Questions",
@@ -217,11 +222,12 @@
    "The Pause-and-Ask Opener (Agenda Setting)",
    "Handling 'I Need to Think It Over'",
    "The Challenger Teach-Tailor-Take Control Approach",
-   "No-Oriented Questions"
+   "No-Oriented Questions",
+   "Asking for Referrals"
   ]
  },
  "last_vocab": {
-  "word": "Ambivalent",
-  "def": "Having mixed or conflicting feelings about something, wanting two opposite things at once."
+  "word": "Prescient",
+  "def": "Showing knowledge of events before they happen, or seeing what is likely to come."
  }
 }
