@@ -36,7 +36,8 @@
    "Self-Serving Bias",
    "The Bandwagon Effect",
    "Optimism Bias",
-   "Mental Accounting"
+   "Mental Accounting",
+   "The Spacing Effect"
   ],
   "vocab": [
    "Equanimity",
@@ -74,7 +75,8 @@
    "Contingent",
    "Heed",
    "Ambivalent",
-   "Prescient"
+   "Prescient",
+   "Fungible"
   ],
   "finance": [
    "Compound Growth",
@@ -112,7 +114,8 @@
    "Cyclical Industries and Upcycles",
    "Capital Expenditures (CapEx)",
    "Dividend Yield and Payout Ratio",
-   "Tax-Loss Harvesting and the Wash-Sale Rule"
+   "Tax-Loss Harvesting and the Wash-Sale Rule",
+   "Position Sizing"
   ],
   "business": [
    "Value Proposition",
@@ -150,7 +153,8 @@
    "Recurring Revenue",
    "Marginal Cost and the Zero-Marginal-Cost Model",
    "Land and Expand",
-   "Burn Rate and Runway"
+   "Burn Rate and Runway",
+   "Pricing Models: Value-Based vs. Cost-Plus"
   ],
   "mental_model": [
    "Second-Order Thinking",
@@ -188,7 +192,8 @@
    "Via Negativa",
    "The Ladder of Inference",
    "The Law of Large Numbers",
-   "The Barbell Strategy"
+   "The Barbell Strategy",
+   "The Fresh Start Effect"
   ],
   "sales": [
    "Open-Ended Discovery Questions",
@@ -223,11 +228,12 @@
    "Handling 'I Need to Think It Over'",
    "The Challenger Teach-Tailor-Take Control Approach",
    "No-Oriented Questions",
-   "Asking for Referrals"
+   "Asking for Referrals",
+   "The Pre-Call Plan"
   ]
  },
  "last_vocab": {
-  "word": "Prescient",
-  "def": "Showing knowledge of events before they happen, or seeing what is likely to come."
+  "word": "Fungible",
+  "def": "Interchangeable with another item of the same kind, so that any one unit is equal in value to any other."
  }
 }
