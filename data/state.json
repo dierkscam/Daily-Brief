@@ -37,7 +37,8 @@
    "The Bandwagon Effect",
    "Optimism Bias",
    "Mental Accounting",
-   "The Spacing Effect"
+   "The Spacing Effect",
+   "The Default Effect"
   ],
   "vocab": [
    "Equanimity",
@@ -76,7 +77,8 @@
    "Heed",
    "Ambivalent",
    "Prescient",
-   "Fungible"
+   "Fungible",
+   "Anticipate"
   ],
   "finance": [
    "Compound Growth",
@@ -115,7 +117,8 @@
    "Capital Expenditures (CapEx)",
    "Dividend Yield and Payout Ratio",
    "Tax-Loss Harvesting and the Wash-Sale Rule",
-   "Position Sizing"
+   "Position Sizing",
+   "Stock-Based Compensation and Dilution"
   ],
   "business": [
    "Value Proposition",
@@ -154,7 +157,8 @@
    "Marginal Cost and the Zero-Marginal-Cost Model",
    "Land and Expand",
    "Burn Rate and Runway",
-   "Pricing Models: Value-Based vs. Cost-Plus"
+   "Pricing Models: Value-Based vs. Cost-Plus",
+   "Platform vs. Product Thinking"
   ],
   "mental_model": [
    "Second-Order Thinking",
@@ -193,7 +197,8 @@
    "The Ladder of Inference",
    "The Law of Large Numbers",
    "The Barbell Strategy",
-   "The Fresh Start Effect"
+   "The Fresh Start Effect",
+   "The Cost of Context Switching"
   ],
   "sales": [
    "Open-Ended Discovery Questions",
@@ -229,11 +234,12 @@
    "The Challenger Teach-Tailor-Take Control Approach",
    "No-Oriented Questions",
    "Asking for Referrals",
-   "The Pre-Call Plan"
+   "The Pre-Call Plan",
+   "The Sandwich Feedback Close"
   ]
  },
  "last_vocab": {
-  "word": "Fungible",
-  "def": "Interchangeable with another item of the same kind, so that any one unit is equal in value to any other."
+  "word": "Anticipate",
+  "def": "To expect something and prepare for it ahead of time."
  }
 }
