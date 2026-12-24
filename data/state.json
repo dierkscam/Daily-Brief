@@ -38,7 +38,8 @@
    "Optimism Bias",
    "Mental Accounting",
    "The Spacing Effect",
-   "The Default Effect"
+   "The Default Effect",
+   "The Hot-Cold Empathy Gap"
   ],
   "vocab": [
    "Equanimity",
@@ -78,7 +79,8 @@
    "Ambivalent",
    "Prescient",
    "Fungible",
-   "Anticipate"
+   "Anticipate",
+   "Pertinent"
   ],
   "finance": [
    "Compound Growth",
@@ -118,7 +120,8 @@
    "Dividend Yield and Payout Ratio",
    "Tax-Loss Harvesting and the Wash-Sale Rule",
    "Position Sizing",
-   "Stock-Based Compensation and Dilution"
+   "Stock-Based Compensation and Dilution",
+   "Share Buybacks and Per-Share Value"
   ],
   "business": [
    "Value Proposition",
@@ -158,7 +161,8 @@
    "Land and Expand",
    "Burn Rate and Runway",
    "Pricing Models: Value-Based vs. Cost-Plus",
-   "Platform vs. Product Thinking"
+   "Platform vs. Product Thinking",
+   "Pivot vs. Persevere"
   ],
   "mental_model": [
    "Second-Order Thinking",
@@ -198,7 +202,8 @@
    "The Law of Large Numbers",
    "The Barbell Strategy",
    "The Fresh Start Effect",
-   "The Cost of Context Switching"
+   "The Cost of Context Switching",
+   "The Law of Triviality (Bikeshedding)"
   ],
   "sales": [
    "Open-Ended Discovery Questions",
@@ -235,11 +240,12 @@
    "No-Oriented Questions",
    "Asking for Referrals",
    "The Pre-Call Plan",
-   "The Sandwich Feedback Close"
+   "The Sandwich Feedback Close",
+   "Good-Better-Best Option Framing"
   ]
  },
  "last_vocab": {
-  "word": "Anticipate",
-  "def": "To expect something and prepare for it ahead of time."
+  "word": "Pertinent",
+  "def": "Directly relevant to the matter being considered."
  }
 }
