@@ -39,7 +39,8 @@
    "Mental Accounting",
    "The Spacing Effect",
    "The Default Effect",
-   "The Hot-Cold Empathy Gap"
+   "The Hot-Cold Empathy Gap",
+   "Implementation Intentions"
   ],
   "vocab": [
    "Equanimity",
@@ -80,7 +81,8 @@
    "Prescient",
    "Fungible",
    "Anticipate",
-   "Pertinent"
+   "Pertinent",
+   "Elucidate"
   ],
   "finance": [
    "Compound Growth",
@@ -121,7 +123,8 @@
    "Tax-Loss Harvesting and the Wash-Sale Rule",
    "Position Sizing",
    "Stock-Based Compensation and Dilution",
-   "Share Buybacks and Per-Share Value"
+   "Share Buybacks and Per-Share Value",
+   "Bid-Ask Spreads and Slippage"
   ],
   "business": [
    "Value Proposition",
@@ -162,7 +165,8 @@
    "Burn Rate and Runway",
    "Pricing Models: Value-Based vs. Cost-Plus",
    "Platform vs. Product Thinking",
-   "Pivot vs. Persevere"
+   "Pivot vs. Persevere",
+   "Distribution Channels"
   ],
   "mental_model": [
    "Second-Order Thinking",
@@ -203,7 +207,8 @@
    "The Barbell Strategy",
    "The Fresh Start Effect",
    "The Cost of Context Switching",
-   "The Law of Triviality (Bikeshedding)"
+   "The Law of Triviality (Bikeshedding)",
+   "Zero-Based Thinking"
   ],
   "sales": [
    "Open-Ended Discovery Questions",
@@ -241,11 +246,12 @@
    "Asking for Referrals",
    "The Pre-Call Plan",
    "The Sandwich Feedback Close",
-   "Good-Better-Best Option Framing"
+   "Good-Better-Best Option Framing",
+   "Before-After-Bridge Storytelling"
   ]
  },
  "last_vocab": {
-  "word": "Pertinent",
-  "def": "Directly relevant to the matter being considered."
+  "word": "Elucidate",
+  "def": "To make something clear by explaining it in detail."
  }
 }
