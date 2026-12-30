@@ -40,7 +40,8 @@
    "The Spacing Effect",
    "The Default Effect",
    "The Hot-Cold Empathy Gap",
-   "Implementation Intentions"
+   "Implementation Intentions",
+   "The Availability Cascade"
   ],
   "vocab": [
    "Equanimity",
@@ -82,7 +83,8 @@
    "Fungible",
    "Anticipate",
    "Pertinent",
-   "Elucidate"
+   "Elucidate",
+   "Rigorous"
   ],
   "finance": [
    "Compound Growth",
@@ -124,7 +126,8 @@
    "Position Sizing",
    "Stock-Based Compensation and Dilution",
    "Share Buybacks and Per-Share Value",
-   "Bid-Ask Spreads and Slippage"
+   "Bid-Ask Spreads and Slippage",
+   "Yield Curve Basics"
   ],
   "business": [
    "Value Proposition",
@@ -166,7 +169,8 @@
    "Pricing Models: Value-Based vs. Cost-Plus",
    "Platform vs. Product Thinking",
    "Pivot vs. Persevere",
-   "Distribution Channels"
+   "Distribution Channels",
+   "Unit of Work: The Bottleneck Audit for Founders"
   ],
   "mental_model": [
    "Second-Order Thinking",
@@ -208,7 +212,8 @@
    "The Fresh Start Effect",
    "The Cost of Context Switching",
    "The Law of Triviality (Bikeshedding)",
-   "Zero-Based Thinking"
+   "Zero-Based Thinking",
+   "The Red Team"
   ],
   "sales": [
    "Open-Ended Discovery Questions",
@@ -247,11 +252,12 @@
    "The Pre-Call Plan",
    "The Sandwich Feedback Close",
    "Good-Better-Best Option Framing",
-   "Before-After-Bridge Storytelling"
+   "Before-After-Bridge Storytelling",
+   "The Feature-Benefit-Proof Bridge"
   ]
  },
  "last_vocab": {
-  "word": "Elucidate",
-  "def": "To make something clear by explaining it in detail."
+  "word": "Rigorous",
+  "def": "Extremely thorough, careful, and exact, with high standards."
  }
 }
